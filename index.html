@@ -1278,6 +1278,14 @@ listaCursos.appendChild(boton);
           <p>${escaparHTML(curso.dirigido)}</p>
         </div>
       `;
+      if (curso.practicas) {
+  contenido += `
+    <div class="cc-course-section">
+      <h4>Prácticas profesionales</h4>
+      <p>${escaparHTML(curso.practicas)}</p>
+    </div>
+  `;
+}
     }
 if (curso.link) {
   contenido += `
