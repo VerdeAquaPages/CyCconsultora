@@ -1268,7 +1268,17 @@ listaCursos.appendChild(boton);
         </div>
       `;
     }
-
+if (curso.link) {
+  contenido += `
+    <a href="${curso.link}"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="cc-modal-cta"
+       style="background: #1689c4; margin-top: 15px;">
+       Visitar página relacionada ↗
+    </a>
+  `;
+}
     contenido += `
       <a class="cc-modal-cta" href="${enlaceWhatsApp}" target="_blank" rel="noopener">
         <span class="cc-whatsapp-symbol">◉</span> Inscribirme
