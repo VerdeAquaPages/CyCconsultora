@@ -1198,9 +1198,9 @@ listaCursos.appendChild(boton);
     if (!modulo || !modulo.cursos[indice]) return;
 
     const curso = modulo.cursos[indice];
-    const duracion = curso.duracion || "Virtual";
+    const duracion = curso.duracion || "5 meses";
     const modalidad = curso.modalidad || "Virtual";
-    const certificacion = curso.certificacion || "Virtual";
+    const certificacion = curso.certificacion || "Se entregan certificados de la Institución Fundar";
     const icono = curso.icono || "🎓";
     const mensaje = encodeURIComponent("Hola, quisiera recibir información para inscribirme en el curso " + curso.nombre + ".");
     const enlaceWhatsApp = "https://wa.me/" + whatsappInscripciones + "?text=" + mensaje;
