@@ -1286,13 +1286,13 @@ listaCursos.appendChild(boton);
 
     // PRÁCTICAS PROFESIONALES
     if (curso.practicas) {
-      contenido += `
-        <div class="cc-course-section">
-          <h4>💻 Práctica Profesional con Sistemas Reales.</h4>
-          <p>${escaparHTML(curso.practicas)}</p>
-        </div>
-      `;
-    }
+  contenido += `
+    <div class="cc-course-section">
+      <h4>💻 Práctica Profesional con Sistemas Reales.</h4>
+      <p>${curso.practicas}</p>
+    </div>
+  `;
+}
 
     if (curso.link) {
       contenido += `
