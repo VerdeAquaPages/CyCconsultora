@@ -1289,7 +1289,7 @@ listaCursos.appendChild(boton);
   contenido += `
     <div class="cc-course-section">
       <h4>💻 Práctica Profesional con Sistemas Reales.</h4>
-      <p>${curso.practicas}</p>
+      <p>${escaparHTML(curso.practicas)}</p>
     </div>
   `;
 }
