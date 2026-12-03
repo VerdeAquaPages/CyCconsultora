@@ -2687,6 +2687,389 @@ document.addEventListener("keydown", function(e) {
   </p>
 
 </footer>
+  <style id="cc-responsive-final">
+
+/* =====================================
+   AJUSTES PARA CELULARES
+   ===================================== */
+
+@media (max-width: 768px) {
+
+  html {
+    width: 100%;
+    overflow-x: hidden;
+    scroll-padding-top: 82px;
+  }
+
+  body {
+    width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+  /* BARRA SUPERIOR */
+
+  .top-bar {
+    padding: 8px 12px;
+    gap: 8px 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-size: 11px;
+  }
+
+  /* ENCABEZADO Y LOGO */
+
+  header {
+    min-height: 76px;
+    box-sizing: border-box;
+    padding: 8px 14px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+
+  .logo img {
+    display: block;
+    width: auto;
+    max-width: min(58vw, 205px);
+    height: auto;
+    max-height: 68px;
+    object-fit: contain;
+    padding: 4px;
+    border-width: 2px;
+    border-radius: 10px;
+  }
+
+  /* BOTÓN DEL MENÚ */
+
+  .menu-toggle {
+    display: block !important;
+    flex: 0 0 auto;
+    min-width: 48px;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid #3f72af;
+    border-radius: 8px;
+    background: rgba(255,255,255,.94);
+    color: #27496d;
+    font-size: 15px;
+    font-weight: 700;
+  }
+
+  header nav {
+    display: block;
+  }
+
+  /* CONTENIDO GENERAL */
+
+  main {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px 14px;
+    box-sizing: border-box;
+  }
+
+  section {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  section h1 {
+    font-size: clamp(25px, 7vw, 34px);
+    line-height: 1.2;
+  }
+
+  section h2 {
+    font-size: clamp(21px, 6vw, 29px);
+    line-height: 1.3;
+  }
+
+  section p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* CURSOS */
+
+  #cursos .cc-header h2 {
+    font-size: 25px;
+    line-height: 1.3;
+  }
+
+  #cursos .cc-header p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  #cursos .cc-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  #cursos .cc-module {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #cursos .cc-image {
+    height: clamp(155px, 48vw, 220px);
+  }
+
+  #cursos .cc-info {
+    padding: 16px;
+  }
+
+  #cursos .cc-info h4 {
+    font-size: 17px;
+    line-height: 1.35;
+  }
+
+  #cursos .cc-info p {
+    font-size: 13px;
+    line-height: 1.55;
+  }
+
+  #cursos .cc-explore {
+    font-size: 11px;
+  }
+
+  #cursos .cc-courses-grid,
+  .cc-courses-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+  }
+
+  .cc-course-card {
+    min-height: 76px;
+    padding: 18px;
+  }
+
+  .cc-course-card h4 {
+    font-size: 17px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .cc-course-card span {
+    font-size: 11px;
+  }
+
+  .cc-module-heading h3 {
+    font-size: 23px;
+    line-height: 1.3;
+  }
+
+  .cc-module-heading p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .cc-back {
+    min-height: 44px;
+    font-size: 14px;
+  }
+
+  /* VENTANA DE INFORMACIÓN DEL CURSO */
+
+  .cc-course-modal {
+    align-items: center;
+    padding: max(10px, env(safe-area-inset-top))
+             10px
+             max(10px, env(safe-area-inset-bottom));
+  }
+
+  .cc-modal-dialog {
+    width: 100%;
+    max-width: 100%;
+    max-height: 90dvh;
+    box-sizing: border-box;
+    padding: 20px 16px;
+    border-radius: 15px;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .cc-modal-header {
+    gap: 10px;
+    padding-bottom: 15px;
+    margin-bottom: 17px;
+  }
+
+  .cc-modal-title-wrap {
+    gap: 9px;
+  }
+
+  .cc-modal-main-icon {
+    flex-basis: 32px;
+    font-size: 29px;
+  }
+
+  .cc-modal-header h3 {
+    font-size: 21px;
+    overflow-wrap: anywhere;
+  }
+
+  .cc-modal-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .cc-modal-close {
+    flex-basis: 42px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .cc-modal-info-list {
+    padding: 0;
+    gap: 14px;
+  }
+
+  .cc-modal-info-row {
+    gap: 10px;
+  }
+
+  .cc-modal-info-row h4,
+  .cc-course-section h4 {
+    font-size: 15px;
+  }
+
+  .cc-modal-info-row p,
+  .cc-course-section p,
+  .cc-course-section ul {
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  .cc-course-section {
+    padding: 14px;
+    margin-bottom: 14px;
+  }
+
+  .cc-modal-cta {
+    width: 100%;
+    min-height: 48px;
+    box-sizing: border-box;
+    margin-top: 15px;
+  }
+
+  /* OTROS MODALES */
+
+  .modal-curso {
+    padding: 10px;
+    align-items: center;
+  }
+
+  .modal-contenido {
+    width: 100%;
+    max-width: 100%;
+    max-height: 90dvh;
+    padding: 58px 18px 22px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .modal-contenido h2 {
+    font-size: 21px;
+    line-height: 1.3;
+  }
+
+  .modal-contenido p,
+  .modal-contenido li {
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  /* BANNER INFERIOR */
+
+  #banner-aviso {
+    position: relative;
+    bottom: auto;
+    width: 100%;
+    margin: 18px 0 0;
+    padding: 11px 12px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    font-size: 13px;
+  }
+
+  #banner-mensaje {
+    display: block;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    animation: none;
+  }
+
+  /* PIE DE PÁGINA */
+
+  footer {
+    width: 100%;
+    margin: 0;
+    padding: 16px 14px calc(16px + env(safe-area-inset-bottom));
+    box-sizing: border-box;
+  }
+
+  footer p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  /* EDITOR DEL BANNER */
+
+  #editor-banner {
+    padding: 12px;
+    box-sizing: border-box;
+  }
+
+  #editor-banner .caja-editor {
+    width: 100%;
+    max-width: 360px;
+    max-height: 90dvh;
+    overflow-y: auto;
+    box-sizing: border-box;
+  }
+}
+
+/* CELULARES PEQUEÑOS */
+
+@media (max-width: 380px) {
+
+  .top-bar {
+    gap: 7px 10px;
+    font-size: 10px;
+  }
+
+  header {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  main {
+    padding-left: 11px;
+    padding-right: 11px;
+  }
+
+  #cursos .cc-info h4 {
+    font-size: 16px;
+  }
+
+  .cc-modal-dialog {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+}
+
+</style>
 </body>
 
 </html>
